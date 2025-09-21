@@ -1,0 +1,4 @@
+A programming interpeter made in python.
+
+
+Highly inspired ( copied ) from https://www.youtube.com/watch?v=8VB5TY1sIRo&list=PL_2VhOvlMk4UHGqYCLWc6GO8FaPl8fQTh
